@@ -10,12 +10,12 @@ const SKILLS = [
   { name: 'DSA & OOP', level: 85 },
 ];
 const PROJECTS = [
-  { title: 'Playground App', desc: 'Cross-platform social play experience built in Flutter with realtime Firebase sync.', tech: ['Flutter','Firebase','Provider'], link: '#' },
-  { title: 'Event Management', desc: 'Full-stack platform for event scheduling, RSVPs, and analytics dashboards.', tech: ['Flutter','Node.js','MongoDB'], link: '#' },
-  { title: 'ViewSys Cloud', desc: 'Cloud-based monitoring system with responsive dashboards and live metrics.', tech: ['Flutter Web','REST','Charts'], link: '#' },
+  { title: 'Playground App', desc: 'Cross-platform social play experience built in Flutter with realtime Firebase sync.', tech: ['Flutter','Firebase','Provider'], link: 'https://github.com/HarshitaTyagi18/playground-quiz-and-product-application-' },
+  { title: 'Event Management', desc: 'Full-stack platform for event scheduling, RSVPs, and analytics dashboards.', tech: ['Flutter','Node.js','MongoDB'], link: 'https://github.com/HarshitaTyagi18/Event-App' },
+  { title: 'ViewSys Cloud', desc: 'Cloud-based monitoring system with responsive dashboards and live metrics.', tech: ['Flutter Web','REST','Charts'], link: 'https://github.com/unbaiq/viewsyscloudapp' },
 ];
 const EXPERIENCE = [
-  { role: 'Flutter Developer Intern', org: 'Unbaiq', when: '2026 – Present', desc: 'Building production Flutter screens with state management, REST integrations, and Firebase auth. Shipped responsive UI components for the Playground App.' },
+  { role: 'Flutter Developer Intern', org: 'Unbaiq', when: 'Feb 2026 – Present', desc: 'Building production Flutter screens with state management, REST integrations, and Firebase auth. Shipped responsive UI components for the Playground App.' },
   { role: 'CyberSecurity Intern', org: 'Ordnance Factory', when: '2023', desc: 'Worked on internal tooling and process automation; gained exposure to cybersecurity for defence area.' },
 ];
 

@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Harshita Tyagi — Flutter Developer & Mobile App Engineer</title>
+<meta name="description" content="Portfolio of Harshita Tyagi — Flutter Developer, Mobile App Engineer, and B.Tech Computer Science Engineer building scalable cross-platform mobile apps." />
+<meta property="og:title" content="Harshita Tyagi — Flutter Developer" />
+<meta property="og:description" content="Flutter Developer & Mobile App Engineer building cross-platform apps." />
+<meta property="og:type" content="website" />
+<meta name="twitter:card" content="summary_large_image" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<div class="scroll-progress" id="scrollProgress"></div>
+
+<!-- NAV -->
+<header class="nav" id="nav">
+  <div class="container nav-inner">
+    <a href="#home" class="logo"><span class="logo-mark">HT</span><span>Harshita Tyagi</span></a>
+    <nav class="nav-links" id="navLinks">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="icon-btn" id="themeToggle" aria-label="Toggle theme">🌙</button>
+      <button class="icon-btn mobile-only" id="menuBtn" aria-label="Menu">☰</button>
+    </div>
+  </div>
+</header>
+
+<!-- HERO -->
+<section id="home" class="hero">
+  <div class="mesh"></div>
+  <div class="container hero-inner">
+    <div class="hero-text">
+      <div class="badge"><span class="dot"></span>Available for Flutter Developer roles</div>
+      <h1 class="display">Harshita <span class="gradient-text">Tyagi</span></h1>
+      <div class="typed-line"><span id="typed" class="gradient-text"></span><span class="caret"></span></div>
+      <p class="lead">B.Tech Computer Science Engineer and Flutter Developer passionate about building scalable cross-platform mobile applications with Flutter, Firebase, and modern software architecture.</p>
+      <div class="cta-row">
+        <a href="resume.pdf" download="Harshita-Tyagi-Resume.pdf" id="resumeBtn" class="btn btn-primary">⬇ Download Resume</a>
+        <a href="#projects" class="btn btn-ghost">View Projects →</a>
+        <a href="#contact" class="btn btn-link">Contact Me</a>
+      </div>
+      <div class="socials">
+        <a href="https://github.com/" target="_blank" rel="noreferrer" aria-label="GitHub" class="social">GH</a>
+        <a href="https://linkedin.com/" target="_blank" rel="noreferrer" aria-label="LinkedIn" class="social">in</a>
+        <a href="mailto:harshitatya1803@gmail.com" aria-label="Email" class="social">✉</a>
+      </div>
+    </div>
+    <div class="hero-art">
+      <div class="glow-blob"></div>
+      <img src="hero.jpg" alt="Developer workspace illustration" loading="eager" />
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="section">
+  <div class="container">
+    <p class="eyebrow">About</p>
+    <h2 class="h2">Crafting mobile experiences that scale</h2>
+    <p class="subtitle">A focused developer balancing strong CS fundamentals with hands-on Flutter shipping experience.</p>
+    <div class="grid-2">
+      <div class="glass card">
+        <h3>Who I am</h3>
+        <p>I'm  B.Tech Graduate CSE student and Mobile Application developer. I love translating clean designs into smooth, performant Flutter UIs and integrating realtime backends with Firebase.</p>
+      </div>
+      <div class="glass card">
+        <h3>What I'm into</h3>
+        <p>Cross-platform mobile development, design systems, clean architecture (Bloc/Provider), and shipping production apps that feel native on both Android and iOS.</p>
+      </div>
+    </div>
+    <div class="stats">
+      <div class="stat"><span data-count="10" class="count">0</span><span>+ Projects</span></div>
+      <div class="stat"><span data-count="2" class="count">0</span><span>+ Years Coding</span></div>
+      <div class="stat"><span data-count="10" class="count">0</span><span>+ Tech Stack</span></div>
+      <div class="stat"><span data-count="100" class="count">0</span><span>% Passion</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" class="section alt">
+  <div class="container">
+    <p class="eyebrow">Skills</p>
+    <h2 class="h2">Tools I build with</h2>
+    <div class="skills-grid" id="skillsGrid"></div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" class="section">
+  <div class="container">
+    <p class="eyebrow">Projects</p>
+    <h2 class="h2">Selected work</h2>
+    <div class="projects-grid" id="projectsGrid"></div>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience" class="section alt">
+  <div class="container">
+    <p class="eyebrow">Experience</p>
+    <h2 class="h2">Where I've worked</h2>
+    <div class="timeline" id="timeline"></div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="section">
+  <div class="container">
+    <p class="eyebrow">Contact</p>
+    <h2 class="h2">Let's build something together</h2>
+    <p class="subtitle">Have a role, project or collaboration in mind? Drop a message.</p>
+    <div class="contact-grid">
+      <div class="contact-info">
+        <div class="glass card"><strong>📍 Location</strong><p>Muradnagar, Uttar Pradesh, India</p></div>
+        <a href="mailto:harshitatya1803@gmail.com" class="glass card link"><strong>✉ Email</strong><p>harshitatya1803@gmail.com</p></a>
+        <div class="contact-socials">
+          <a href="https://linkedin.com/" target="_blank" rel="noreferrer" class="glass card link">in LinkedIn</a>
+          <a href="https://github.com/" target="_blank" rel="noreferrer" class="glass card link">GH GitHub</a>
+        </div>
+      </div>
+      <form id="contactForm" class="glass card form">
+        <div class="grid-2-sm">
+          <label>Name<input required name="name" maxlength="200" placeholder="Your name" /></label>
+          <label>Email<input required name="email" type="email" maxlength="200" placeholder="you@example.com" /></label>
+        </div>
+        <label>Subject<input required name="subject" maxlength="200" placeholder="What's this about?" /></label>
+        <label>Message<textarea required name="message" rows="5" maxlength="1000" placeholder="Tell me about your project..."></textarea></label>
+        <button type="submit" class="btn btn-primary" id="submitBtn">✉ Send Message</button>
+        <p class="form-status" id="formStatus" role="status"></p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container footer-inner">
+    <span>© <span id="year"></span> Harshita Tyagi. Built with Flutter energy.</span>
+    <div class="footer-socials">
+      <a href="https://github.com/" target="_blank" rel="noreferrer">GH</a>
+      <a href="https://linkedin.com/" target="_blank" rel="noreferrer">in</a>
+      <a href="mailto:harshitatya1803@gmail.com">✉</a>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
